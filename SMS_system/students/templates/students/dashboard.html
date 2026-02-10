@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            padding: 30px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+        }
+        h2 {
+            margin-bottom: 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+        .card {
+            background: #f9fafb;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .label {
+            color: #555;
+            font-size: 14px;
+        }
+        .value {
+            font-weight: bold;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Welcome, {{ student.name }}</h2>
+
+        <div class="grid">
+            <div class="card">
+                <div class="label">Roll No</div>
+                <div class="value">{{ student.roll_no }}</div>
+            </div>
+            <div class="card">
+                <div class="label">Class</div>
+                <div class="value">{{ student.student_class }}</div>
+            </div>
+            <div class="card">
+                <div class="label">Gender</div>
+                <div class="value">{{ student.gender }}</div>
+            </div>
+            <div class="card">
+                <div class="label">Blood Group</div>
+                <div class="value">{{ student.blood_group }}</div>
+            </div>
+            <div class="card">
+                <div class="label">Attendance</div>
+                <div class="value">{{ student.attendance }}%</div>
+            </div>
+            <div class="card">
+                <div class="label">Exam Marks</div>
+                <div class="value">{{ student.exam_marks }}</div>
+            </div>
+            <div class="card">
+                <div class="label">Total Fees</div>
+                <div class="value">₹{{ student.total_fees }}</div>
+            </div>
+            <div class="card">
+                <div class="label">Fees Paid</div>
+                <div class="value">₹{{ student.fees_paid }}</div>
+            </div>
+            <div class="card">
+                <div class="label">Fees Pending</div>
+                <div class="value">₹{{ student.fees_pending }}</div>
+            </div>
+            <div class="card">
+                <div class="label">Parent Phone</div>
+                <div class="value">{{ student.parents_phone }}</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
